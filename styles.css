@@ -615,9 +615,6 @@ img, video, svg, canvas {
 }
 
 .cs-contacts {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.75rem 1rem;
   padding-bottom: 1rem;
   margin-bottom: 1rem;
   border-bottom: 1px solid var(--line);
@@ -647,11 +644,6 @@ img, video, svg, canvas {
   color: var(--ink);
   font-variant-numeric: tabular-nums;
   text-decoration: none;
-}
-
-a.cs-contact-num:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 .cs-types {
@@ -752,10 +744,6 @@ a.cs-contact-num:hover {
 
   .product-specimen {
     width: 76px;
-  }
-
-  .cs-contacts {
-    grid-template-columns: 1fr;
   }
 
   .cs-fab {
